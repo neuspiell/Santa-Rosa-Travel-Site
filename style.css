@@ -7,6 +7,7 @@ body {
     margin: 0;
     padding: 0;
     width: 100%;
+    scroll-behavior: smooth;
 }
 
 /*HERO BACKGROUND */
@@ -41,7 +42,7 @@ body {
     border-radius: 30px;
     padding: 8px 16px;
     display: inline-block;
-    transition: background 0.5s, color 0.5s;
+    transition: background 0.5s ease, color 0.5s ease;
 }
 
 .navigation-bar a:hover {
@@ -65,8 +66,6 @@ body {
     font-size: 15px;
     font-family: 'Montserrat', sans-serif;
     color: #ffffff;
-    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
-    line-height: 1.6;
 }
 
 .hero-text {
@@ -84,11 +83,73 @@ body {
     margin: 0 0 0.25rem;
 }
 
-.hero-via {
-    font-size: 1rem;
-    padding: 0;
-    margin: 0;
+.hero-discover {
+    text-decoration: none;
+    color: #ffffff;
+    background: #657a42;
+    font-size: 16px;
+    font-family: 'Montserrat', sans-serif;
+    border-radius: 30px;
+    padding: 8px 16px;
+    display: inline-block;
 }
+
+.hero-discover:hover {
+    transition: color 0.5s ease;
+    cursor: pointer;
+    color: #212121;
+}
+
+.hero-discover:active {
+    color: #ffffff;
+    transition-duration: 0.5s;
+}
+
+/* DISCOVER, ATD */
+.about-the-destination {
+    padding: 50px 25px;
+    background-color: #657a42;
+}
+
+.atd {
+    margin: 0 auto;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    width: 75%;
+}
+
+.atd-picture img {
+    border-radius: 20px;
+    width: 80%;
+    display: block;
+    object-fit: cover;
+    margin: auto;
+
+}
+.atd-paragraph {
+    flex: 1;
+}
+
+.atd-p {
+    margin: 0;
+    width: 95%;
+}
+
+.atd-h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2.8vw;
+
+}
+
+
+
+
+
+
+
+
+
 
 /* MOBILE VIEW*/
 /* HAMBURGER (NOT VISIBLE DESKTOP VIEW)*/
@@ -124,5 +185,16 @@ body {
 
     .nav-buttons.active {
         display: flex;
+    }
+
+    /* ATD */
+    .atd {
+        width: 100%;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .atd-paragraph, .atd-picture {
+        width: 100%;
     }
 }
