@@ -22,14 +22,22 @@ body {
 }
 
 /* NAV BAR */
+.nav-bar {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
 .navigation-bar {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 15px 40px;
     background: transparent;
-    position: sticky;
-    top: 0;
     transition: background 0.5s;
 }
 
@@ -107,7 +115,6 @@ body {
 
 /* DISCOVER, ATD */
 .about-the-destination {
-    padding: 50px 25px;
     background-color: #657a42;
 }
 
@@ -116,7 +123,7 @@ body {
     padding: 50px;
     display: flex;
     align-items: center;
-    width: 75%;
+    width: 80%;
 }
 
 .atd-picture img {
@@ -139,7 +146,7 @@ body {
 .atd-h1 {
     font-family: "Cormorant Garamond", serif;
     font-size: 2.8vw;
-
+    margin: 0;
 }
 
 
