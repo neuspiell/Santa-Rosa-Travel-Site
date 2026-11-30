@@ -483,14 +483,12 @@ body {
     margin: 20px 0;
 }
 
-.itinerary-controls select,
-.budget-fields input {
+.itinerary-controls select {
     padding: 12px;
     border: 1px solid #ccc;
     border-radius: 7px;
     font: inherit;
 }
-
 .itinerary-controls select {
     flex: 1;
     min-width: 180px;
@@ -542,49 +540,6 @@ body {
     margin-top: 12px;
 }
 
-.budget-fields {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 18px;
-    margin: 20px 0;
-}
-
-.budget-fields label {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    font-weight: bold;
-}
-
-.budget-fields input {
-    width: 100%;
-    box-sizing: border-box;
-}
-
-.budget-result {
-    background-color: #657a42;
-    color: white;
-    text-align: center;
-    padding: 22px;
-    border-radius: 10px;
-    margin-top: 20px;
-}
-
-.budget-result p {
-    margin-bottom: 5px;
-}
-
-.budget-result h3 {
-    color: white;
-    margin-top: 0;
-}
-
-.budget-note {
-    color: #777;
-    font-size: 13px;
-    margin-top: 15px;
-}
-
 @media (max-width: 768px) {
     .plan-trip {
         padding: 55px 5%;
@@ -592,10 +547,6 @@ body {
 
     .plan-trip h2 {
         font-size: 34px;
-    }
-
-    .budget-fields {
-        grid-template-columns: 1fr;
     }
 
     .itinerary-controls {
