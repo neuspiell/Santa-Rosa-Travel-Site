@@ -229,9 +229,132 @@
 <section>
 </section>
 
-<!--PLAN YOUR TRIP-->
-<section>
+<!-- PLAN YOUR TRIP -->
+<section id="plan-your-trip" class="plan-trip">
+    <div class="plan-container">
+        <h2>PLAN YOUR TRIP</h2>
+        <p class="plan-intro">
+            Make the most of your visit to Santa Rosa.
+            Plan your destinations and estimate your travel expenses.
+        </p>
+
+        <!-- GETTING THERE -->
+        <div class="plan-info">
+            <h3>Getting There</h3>
+            <p>
+                Santa Rosa is accessible through major roads and public
+                transportation. Visitors can travel by private vehicle,
+                bus, jeepney, or other available transport services.
+            </p>
+        </div>
+
+        <!-- GETTING AROUND -->
+        <div class="plan-info">
+            <h3>Getting Around</h3>
+            <p>
+                Local transportation options include jeepneys,
+                tricycles, taxis, and ride-hailing services.
+                Choose the option that best fits your destination.
+            </p>
+        </div>
+
+        <!-- ITINERARY BUILDER -->
+        <div class="plan-card">
+            <h3>Build Your Itinerary</h3>
+            <p>Select a destination and assign it to your preferred time.</p>
+
+            <div class="itinerary-controls">
+                <select id="destination-select">
+                    <option value="">Choose a destination</option>
+                    <option value="Enchanted Kingdom">Enchanted Kingdom</option>
+                    <option value="Nuvali">Nuvali</option>
+                    <option value="Museo de Santa Rosa">Museo de Santa Rosa</option>
+                    <option value="Cuartel de Santo Domingo">Cuartel de Santo Domingo</option>
+                    <option value="Santa Rosa Arch">Santa Rosa Arch</option>
+                </select>
+
+                <select id="time-select">
+                    <option value="Morning">Morning</option>
+                    <option value="Afternoon">Afternoon</option>
+                    <option value="Evening">Evening</option>
+                </select>
+
+                <button type="button" id="add-destination">
+                    Add Destination
+                </button>
+            </div>
+
+            <div id="itinerary-list">
+                <p class="empty-itinerary">
+                    Your itinerary is empty. Add a destination to begin!
+                </p>
+            </div>
+
+            <button type="button" id="clear-itinerary" class="clear-button">
+                Clear Itinerary
+            </button>
+        </div>
+
+        <!-- BUDGET ESTIMATOR -->
+        <div class="plan-card">
+            <h3>Budget Estimator</h3>
+            <p>Adjust the amounts below to estimate your travel expenses.</p>
+
+            <div class="budget-fields">
+                <label>
+                    Transportation (₱)
+                    <input type="number" id="transport-cost" min="0" value="150">
+                </label>
+
+                <label>
+                    Food (₱)
+                    <input type="number" id="food-cost" min="0" value="250">
+                </label>
+
+                <label>
+                    Entrance Fees (₱)
+                    <input type="number" id="entrance-cost" min="0" value="0">
+                </label>
+
+                <label>
+                    Other Expenses (₱)
+                    <input type="number" id="other-cost" min="0" value="100">
+                </label>
+
+                <label>
+                    Number of Travelers
+                    <input type="number" id="traveler-count" min="1" value="1">
+                </label>
+            </div>
+
+            <div class="budget-result">
+                <p>Total Estimated Budget</p>
+                <h3 id="total-budget">₱500.00</h3>
+
+                <p>Estimated Cost Per Person</p>
+                <h3 id="per-person-budget">₱500.00</h3>
+            </div>
+
+            <p class="budget-note">
+                These are sample planning amounts, not official prices.
+                Update them based on your actual expenses.
+            </p>
+        </div>
+
+        <!-- TRAVEL TIPS -->
+        <div class="plan-info">
+            <h3>Travel Tips</h3>
+            <ul>
+                <li>Check attraction schedules before visiting.</li>
+                <li>Bring enough cash for transportation and other expenses.</li>
+                <li>Wear comfortable clothing and footwear.</li>
+                <li>Keep your belongings secure.</li>
+                <li>Plan your destinations according to your available time.</li>
+            </ul>
+        </div>
+    </div>
 </section>
+
 
 <!--CONTACT US-->
 <section>
