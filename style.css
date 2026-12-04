@@ -250,47 +250,74 @@ body {
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 }
 
-/* MARQUEE PICTURES */
-.ta-marquee {
-    width: 100%;
-    height: 270px;
-    overflow: hidden;
+/* CSS-ONLY IMAGE CAROUSEL */
+.ta-carousel {
     position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
 }
 
-.ta-marquee-track {
-    display: flex;
-    flex-wrap: nowrap;
-    width: max-content;
+.ta-carousel input {
+    display: none;
+}
+
+.carousel-images {
+    width: 100%;
     height: 100%;
-    gap: 10px;
-    animation: ta-slide 15s linear infinite;
 }
 
-.ta-marquee-track img {
-    width: 360px;
-    height: 270px;
-    object-fit: contain;
-    object-position: center;
-    flex: 0 0 360px;
-    display: block;
-    background-color: #f4f1e8;
+.carousel-item {
+    display: none;
+    width: 100%;
+    height: 100%;
 }
 
-/* PAUSE ON HOVER */
-.ta-marquee:hover .ta-marquee-track {
-    animation-play-state: paused;
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
-/* MARQUEE ANIMATION */
-@keyframes ta-slide {
-    0% {
-        transform: translateX(0);
-    }
+/* CAROUSEL ARROWS */
+.carousel-controls label {
+    display: none;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 12px 16px;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+}
 
-    100% {
-        transform: translateX(-50%);
-    }
+.prev {
+    left: 12px;
+}
+
+.next {
+    right: 12px;
+}
+
+/* CAROUSEL DOTS */
+.carousel-indicators {
+    position: absolute;
+    bottom: 12px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.carousel-indicators label {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: white;
+    opacity: 0.5;
+    cursor: pointer;
 }
 
 /* CARD CONTENT */
@@ -401,13 +428,8 @@ body {
         font-size: 13px;
     }
 
-    .ta-marquee {
-        height: 220px;
-    }
-
-    .ta-marquee-track img {
-        width: 280px;
-        height: 220px;
+    .ta-carousel {
+    height: 220px;
     }
 
     .ta-content {
