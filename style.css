@@ -315,7 +315,7 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
 .carousel-item img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
 }
 
 /* CAROUSEL ARROWS */
