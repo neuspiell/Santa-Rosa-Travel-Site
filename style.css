@@ -488,7 +488,204 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
     }
 }
 
+/* THINGS TO DO */
+.things-to-do{
+    background-color: #f5f3eb;
+    padding: 30px 3%;
+}
 
+.ttd h2{
+    color: #657a42;
+    text-align: center;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.ttd p{
+    font-family: "Cormorant Garamond", serif;
+    font-size: 16px;
+    margin: 0px 30px 30px 30px;
+    text-align: center;
+}
+
+.ttd-activities{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    color: #657a42;
+    padding-left: 12px;
+    padding-right: 12px;
+    margin-bottom: 0;
+}
+
+.activity-category{
+    font-family: "Cormorant Garamond", serif;
+    color: #657a42;
+    margin: 5px 0px 0px 10px;
+    font-size: 30px;
+}
+
+.activity-description {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    color: #444444;
+    margin: 5px 18px 10px 18px;
+}
+
+.activity-card {
+    flex: 0 0 350px;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    scroll-snap-align: start;
+    z-index: 1;
+    padding-bottom: 15px;
+}
+
+.activity-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    z-index: 2;
+}
+
+.activity-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    display: block;
+}
+
+.activity-location {
+    display: inline-block;
+    background-color: #e2eee3;
+    color: #315c3b;
+    padding: 4px 8px;
+    border-radius: 20px;
+    font-size: 10px;
+    margin: 0px 0px 5px 15px;
+}
+
+.activity-location2{
+    display: inline-block;
+    background-color: #e2eee3;
+    color: #315c3b;
+    padding: 4px 8px;
+    border-radius: 20px;
+    font-size: 10px;
+    margin-left: 0px;
+}
+
+.activity-section{
+    margin: 0px 0px 20px 0px;
+    anchor-scope: --carousel;
+}
+
+.card-container {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    padding: 10px 5px;
+    margin-left: 10px;
+    anchor-name: --carousel;
+}
+
+.card-container::-webkit-scrollbar{
+    display: none;
+}
+
+.card-container::scroll-button(right),
+.card-container::scroll-button(left){
+    border: none;
+    background-color: gray;
+    color: white;
+    height: 30px;
+    width: 32px;
+    border-radius: 50%;
+    padding-bottom: 2px;
+    cursor: pointer;
+    position: fixed;
+    position-anchor: --carousel;
+    opacity: 50%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    z-index: 10;
+}
+
+.card-container::scroll-button(right){
+    content:'→';
+    position-area: right center;
+    translate: -50%;
+}
+.card-container::scroll-button(left){
+    content: '←';
+    position-area: left center;
+    translate: 50%;
+}
+
+.card-container::scroll-button(right):disabled, .card-container::scroll-button(left):disabled{
+    display: none;
+}
+
+/*MOBILE VIEW TTD*/
+@media (max-width: 600px) {
+    .things-to-do {
+        padding: 30px 5%;
+    }
+
+    .ttd h2 {
+        font-size: 30px;
+    }
+
+    .ttd p {
+        font-size: 16px;
+        margin: 0px 0px 30px 0px;
+    }
+
+    .ttd-activities {
+        font-size: 17px;
+    }
+
+    .activity-category {
+        font-size: 23px;
+    }
+
+    .activity-description {
+        font-size: 12px;
+        margin: 8px 15px 15px 15px;
+    }
+
+    .activity-card {
+        flex: 0 0 85%;
+        margin-left: 8px;
+    }
+
+    .activity-card img {
+        height: 110px;
+    }
+
+    .activity-location, .activity-location2 {
+        font-size: 9px;
+    }
+
+    .card-container {
+        gap: 12px;
+        padding: 10px 5px;
+    }
+
+    .card-container::scroll-button(*) {
+        height: 25px;
+        width: 25px;
+        font-size: 12px;
+    }
+
+    .card-container::scroll-button(right), .card-container::scroll-button(left){
+        display: none;
+    }
+}
 
 
 /* PLAN YOUR TRIP */
