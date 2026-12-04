@@ -278,6 +278,45 @@ body {
     height: 100%;
     object-fit: cover;
 }
+/* SHOW THE SELECTED IMAGE */
+input[id$="1"]:checked ~ .carousel-images .carousel-item[class*="img1"],
+input[id$="2"]:checked ~ .carousel-images .carousel-item[class*="img2"],
+input[id$="3"]:checked ~ .carousel-images .carousel-item[class*="img3"],
+input[id$="4"]:checked ~ .carousel-images .carousel-item[class*="img4"],
+input[id$="5"]:checked ~ .carousel-images .carousel-item[class*="img5"] {
+    display: block;
+}
+
+/* SHOW THE CORRECT ARROWS */
+input[id$="1"]:checked ~ .carousel-controls .prev1,
+input[id$="1"]:checked ~ .carousel-controls .next1,
+input[id$="2"]:checked ~ .carousel-controls .prev2,
+input[id$="2"]:checked ~ .carousel-controls .next2,
+input[id$="3"]:checked ~ .carousel-controls .prev3,
+input[id$="3"]:checked ~ .carousel-controls .next3,
+input[id$="4"]:checked ~ .carousel-controls .prev4,
+input[id$="4"]:checked ~ .carousel-controls .next4,
+input[id$="5"]:checked ~ .carousel-controls .prev5,
+input[id$="5"]:checked ~ .carousel-controls .next5 {
+    display: block;
+}
+
+/* HIGHLIGHT THE ACTIVE DOT */
+input[id$="1"]:checked ~ .carousel-indicators label[for$="1"],
+input[id$="2"]:checked ~ .carousel-indicators label[for$="2"],
+input[id$="3"]:checked ~ .carousel-indicators label[for$="3"],
+input[id$="4"]:checked ~ .carousel-indicators label[for$="4"],
+input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
+    opacity: 1;
+    transform: scale(1.3);
+}
+
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
 
 /* CAROUSEL ARROWS */
 .carousel-controls label {
