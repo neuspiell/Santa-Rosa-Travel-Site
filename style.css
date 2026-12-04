@@ -332,11 +332,11 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
 }
 
 .prev {
-    left: 12px;
+    left: calc(50% - 330px);
 }
 
 .next {
-    right: 12px;
+    right: calc(50% - 330px);
 }
 
 /* CAROUSEL DOTS */
