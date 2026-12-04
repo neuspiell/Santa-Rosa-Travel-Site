@@ -276,7 +276,7 @@ body {
 .carousel-item img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
 }
 /* SHOW THE SELECTED IMAGE */
 input[id$="1"]:checked ~ .carousel-images .carousel-item[class*="img1"],
