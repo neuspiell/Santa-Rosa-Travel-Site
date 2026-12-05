@@ -2,17 +2,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
 
 /* HTML, BODY */
+
+
 html,
 body {
     margin: 0;
     padding: 0;
     width: 100%;
     scroll-behavior: smooth;
+    background-color: #f5f3eb;
 }
 
 /*HERO BACKGROUND */
 .top-main {
-    background-image: url("https://staelena.com/cdn/shop/files/DJI_0013a_1_3992x2992.jpg?v=1705992561");
     background-size: cover;
     background-position: center;
     width: 100%;
@@ -116,15 +118,16 @@ body {
 
 /* DISCOVER, ATD */
 .about-the-destination {
-    background-color: #657a42;
+    background-color: #f5f3eb;
 }
 
 .atd {
     margin: 0 auto;
-    padding: 50px;
+    padding: 40px 0;
     display: flex;
     align-items: center;
-    width: 80%;
+    width: 90%;
+    box-sizing: border-box;
 }
 
 .atd-picture img {
@@ -137,17 +140,26 @@ body {
 }
 .atd-paragraph {
     flex: 1;
+    color: #212121;
+
+
 }
 
 .atd-p {
     margin: 0;
     width: 95%;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
 }
 
 .atd-h1 {
     font-family: "Cormorant Garamond", serif;
     font-size: 2.8vw;
     margin: 0;
+    color: #657a42;
+    margin: 0 0 10px;
+    font-weight: bold;
 }
 
 /* TA */
@@ -157,17 +169,32 @@ body {
 
 /* Eat and Stay */
 .accomodation-container {
-    width: 75%;
+    width: 90%;
     max-width:1000px;
     margin:auto;
-    padding: 60px 0;
+    box-sizing: border-box;
 }
 
+.accomodation-par {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    margin: 0 0 30px;
+    text-align: center;
+    color: #212121;
+}
+.hi-h1 {
+    text-align: center;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2.5rem;
+    color: #657a42;
+    margin: 0 0 15px;
+}
 .accomodation-title {
     text-align: center;
-    font-size: 6rem;
-    margin-bottom: 30px;
     font-family: "Cormorant Garamond", serif;
+    font-size: 2rem;
+    color: #657a42;
+    margin: 0 0 15px;
 }
 
 .main-image img {
@@ -189,12 +216,6 @@ body {
     animation: slide 25s linear infinite;
 }
 
-.slider img {
-    width: 220px;
-    height: 140px;
-    object-fit: cover;
-    border-radius: 12px;
-}
 
 @keyframes slide {
     from {
@@ -211,13 +232,17 @@ body {
 }
 
 .hotel-info h2 {
-    margin-bottom: 10px;
+    text-align: center;
     font-family: "Cormorant Garamond", serif;
-    font-size: 3rem;
+    font-size: 2rem;
+    color: #657a42;
+    margin: 0 0 15px;
 }
 
 .hotel-info p {
-    font-size: 1.3rem;
+    color: #212121;
+    font-size: 16px;
+    font-family: 'Montserrat', sans-serif;
 }
 
 .hotel-grid {
@@ -228,10 +253,12 @@ body {
 }
 
 .info-box {
-    background-color: #f5f5f5;
+    background-color: white;
     padding: 20px;
     border-radius: 15px;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+    min-width: 0;
 }
 
 .info-box h3 {
@@ -242,15 +269,20 @@ body {
 
 .info-box p {
     margin-bottom: 0;
-    font-size: 1.2rem;
+    font-size: 16px;
+    overflow-wrap: break-word;
+    font-family: 'Montserrat', sans-serif;
 }
 
 .info-box-attract {
     grid-column: span 2;
-    background-color: #f5f5f5;
+    background-color: white;
     padding: 20px;
     border-radius: 15px;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+    min-width: 0;
+    grid-column: span 2;
 }
 
 .info-box-attract h3 {
@@ -261,7 +293,9 @@ body {
 
 .info-box-attract p {
     margin-bottom: 0;
-    font-size: 1.2rem;
+    font-size: 16px;
+    overflow-wrap: break-word;
+    font-family: 'Montserrat', sans-serif;
 }
 
 .website-link {
@@ -281,17 +315,19 @@ body {
 
 /* el cielito hotel */
 .accomodation-container2 {
-    width: 75%;
+    width: 90%;
     max-width:1000px;
     margin:auto;
+    box-sizing: border-box;
     padding: 60px 0;
 }
 
 .accomodation-title2 {
     text-align: center;
-    font-size: 6rem;
-    margin-bottom: 30px;
     font-family: "Cormorant Garamond", serif;
+    font-size: 2rem;
+    color: #657a42;
+    margin: 0 0 15px;
 }
 
 .main-image2 img {
@@ -314,7 +350,6 @@ body {
 }
 
 .slider2 img {
-    width: 220px;
     height: 140px;
     object-fit: cover;
     border-radius: 12px;
@@ -335,13 +370,17 @@ body {
 }
 
 .hotel-info2 h2 {
-    margin-bottom: 10px;
+    text-align: center;
     font-family: "Cormorant Garamond", serif;
-    font-size: 3rem;
+    font-size: 2rem;
+    color: #657a42;
+    margin: 0 0 15px;
 }
 
 .hotel-info2 p {
-    font-size: 1.3rem;
+    color: #212121;
+    font-size: 16px;
+    font-family: 'Montserrat', sans-serif;
 }
 
 .hotel-grid2 {
@@ -352,10 +391,12 @@ body {
 }
 
 .info-box2 {
-    background-color: #f5f5f5;
+    background-color: white;
     padding: 20px;
     border-radius: 15px;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+    min-width: 0;
 }
 
 .info-box2 h3 {
@@ -366,15 +407,20 @@ body {
 
 .info-box2 p {
     margin-bottom: 0;
-    font-size: 1.2rem;
+    font-size: 16px;
+    overflow-wrap: break-word;
+    font-family: 'Montserrat', sans-serif;
 }
 
 .info-box-attract2 {
     grid-column: span 2;
-    background-color: #f5f5f5;
+    background-color: white;
     padding: 20px;
     border-radius: 15px;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+    min-width: 0;
+    grid-column: span 2;
 }
 
 .info-box-attract2 h3 {
@@ -385,7 +431,9 @@ body {
 
 .info-box-attract2 p {
     margin-bottom: 0;
-    font-size: 1.2rem;
+    font-size: 16px;
+    overflow-wrap: break-word;
+    font-family: 'Montserrat', sans-serif;
 }
 
 .website-link2 {
@@ -405,17 +453,19 @@ body {
 
 /* PASEO PREMIER HOTEL */
 .accomodation-container3 {
-    width: 75%;
+    width: 90%;
     max-width:1000px;
     margin:auto;
+    box-sizing: border-box;
     padding: 60px 0;
 }
 
 .accomodation-title3 {
     text-align: center;
-    font-size: 6rem;
-    margin-bottom: 30px;
     font-family: "Cormorant Garamond", serif;
+    font-size: 2rem;
+    color: #657a42;
+    margin: 0 0 15px;
 }
 
 .main-image3 img {
@@ -438,7 +488,6 @@ body {
 }
 
 .slider3 img {
-    width: 220px;
     height: 140px;
     object-fit: cover;
     border-radius: 12px;
@@ -459,13 +508,17 @@ body {
 }
 
 .hotel-info3 h2 {
-    margin-bottom: 10px;
+    text-align: center;
     font-family: "Cormorant Garamond", serif;
-    font-size: 3rem;
+    font-size: 2rem;
+    color: #657a42;
+    margin: 0 0 15px;
 }
 
 .hotel-info3 p {
-    font-size: 1.3rem;
+    color: #212121;
+    font-size: 16px;
+    font-family: 'Montserrat', sans-serif;
 }
 
 .hotel-grid3 {
@@ -476,10 +529,12 @@ body {
 }
 
 .info-box3 {
-    background-color: #f5f5f5;
+    background-color: white;
     padding: 20px;
     border-radius: 15px;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+    min-width: 0;
 }
 
 .info-box3 h3 {
@@ -490,15 +545,19 @@ body {
 
 .info-box3 p {
     margin-bottom: 0;
-    font-size: 1.2rem;
+    font-size: 16px;
+    overflow-wrap: break-word;
 }
 
 .info-box-attract3 {
     grid-column: span 2;
-    background-color: #f5f5f5;
+    background-color: white;
     padding: 20px;
     border-radius: 15px;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+    min-width: 0;
+    grid-column: span 2;
 }
 
 .info-box-attract3 h3 {
@@ -509,7 +568,9 @@ body {
 
 .info-box-attract3 p {
     margin-bottom: 0;
-    font-size: 1.2rem;
+    font-size: 16px;
+    overflow-wrap: break-word;
+    font-family: 'Montserrat', sans-serif;
 }
 
 .website-link3 {
@@ -529,17 +590,19 @@ body {
 
 /* KAWAYAN VILLAS */
 .accomodation-container4 {
-    width: 75%;
+    width: 90%;
     max-width:1000px;
     margin:auto;
+    box-sizing: border-box;
     padding: 60px 0;
 }
 
 .accomodation-title4 {
     text-align: center;
-    font-size: 6rem;
-    margin-bottom: 30px;
     font-family: "Cormorant Garamond", serif;
+    font-size: 2rem;
+    color: #657a42;
+    margin: 0 0 15px;
 }
 
 .main-image4 img {
@@ -562,7 +625,6 @@ body {
 }
 
 .slider4 img {
-    width: 220px;
     height: 140px;
     object-fit: cover;
     border-radius: 12px;
@@ -583,13 +645,18 @@ body {
 }
 
 .hotel-info4 h2 {
-    margin-bottom: 10px;
+    text-align: center;
     font-family: "Cormorant Garamond", serif;
-    font-size: 3rem;
+    font-size: 2rem;
+    color: #657a42;
+    margin: 0 0 15px;
 }
 
 .hotel-info4 p {
-    font-size: 1.3rem;
+    color: #212121;
+    font-size: 16px;
+    font-family: 'Montserrat', sans-serif;
+
 }
 
 .hotel-grid4 {
@@ -600,10 +667,12 @@ body {
 }
 
 .info-box4 {
-    background-color: #f5f5f5;
-    padding: 20px;
+    background-color: white;
+    padding: 15px;
     border-radius: 15px;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+    min-width: 0;
 }
 
 .info-box4 h3 {
@@ -614,15 +683,20 @@ body {
 
 .info-box4 p {
     margin-bottom: 0;
-    font-size: 1.2rem;
+    font-size: 16px;
+    overflow-wrap: break-word;
+    font-family: 'Montserrat', sans-serif;
 }
 
 .info-box-attract4 {
     grid-column: span 2;
-    background-color: #f5f5f5;
+    background-color:  white;
     padding: 20px;
     border-radius: 15px;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+    min-width: 0;
+    grid-column: span 2;
 }
 
 .info-box-attract4 h3 {
@@ -633,7 +707,9 @@ body {
 
 .info-box-attract4 p {
     margin-bottom: 0;
-    font-size: 1.2rem;
+    font-size: 16px;
+    overflow-wrap: break-word;
+    font-family: 'Montserrat', sans-serif;
 }
 
 .website-link4 {
@@ -673,15 +749,16 @@ body {
     .navham {
         display: block;
         order: -1;
+        cursor: pointer;
     }
 
     .nav-buttons {
         display: none;
         flex-direction: column;
-        width: 100%;
         gap: 10px;
         text-align: center;
         margin-top: 10px;
+        flex-basis: 100%;
     }
 
     .nav-buttons.active {
@@ -690,13 +767,25 @@ body {
 
     /* ATD */
     .atd {
-        width: 100%;
+        max-width: 100%;
         flex-direction: column;
         gap: 25px;
+        padding: 30px 0;
     }
 
     .atd-paragraph, .atd-picture {
-        width: 100%;
+        max-width: 100%;
+        min-width: none;
+        flex: 1 1 auto;
+    }
+
+    .atd-h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+    .atd-paragraph p {
+        font-size: 15px;
+        line-height: 1.6;
     }
 }
 
@@ -706,12 +795,11 @@ body {
 /* MAIN SECTION */
 .tourist-attraction {
     background-color: #f5f3eb;
-    padding: 60px 0;
 }
 
 /* SECTION HEADING */
 .ta {
-    width: 85%;
+    width: 90%;
     margin: 0 auto;
 }
 
@@ -722,7 +810,7 @@ body {
 
 .ta-paragraph h1 {
     font-family: "Cormorant Garamond", serif;
-    font-size: 3rem;
+    font-size: 2.5rem;
     color: #657a42;
     margin: 0 0 10px;
 }
@@ -730,7 +818,7 @@ body {
 .ta-paragraph p {
     font-family: 'Montserrat', sans-serif;
     font-size: 15px;
-    color: #444444;
+    color: #212121;
     margin: 0;
 }
 
@@ -804,7 +892,6 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
     transform: scale(1.3);
 }
 
-
 .carousel-item img {
     width: 100%;
     height: 100%;
@@ -822,6 +909,8 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
     color: white;
     cursor: pointer;
     font-size: 20px;
+    font-family: 'Montserrat', sans-serif;
+
 }
 
 .prev {
@@ -869,7 +958,7 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
     font-family: 'Montserrat', sans-serif;
     font-size: 14px;
     line-height: 1.8;
-    color: #444444;
+    color: #212121;
 }
 
 .ta-content a {
@@ -914,12 +1003,12 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
 .ta-review .rating span {
     font-family: 'Montserrat', sans-serif;
     font-size: 13px;
-    color: #444444;
+    color: #212121;
 }
 
 .ta-review small {
     font-family: 'Montserrat', sans-serif;
-    color: #777777;
+    color: #212121;
     font-size: 11px;
 }
 
@@ -949,7 +1038,7 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
 @media (max-width: 768px) {
 
     .ta {
-        width: 90%;
+        width: 92%;
     }
 
     .ta-paragraph h1 {
@@ -991,15 +1080,17 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
     color: #657a42;
     text-align: center;
     font-family: "Cormorant Garamond", serif;
-    font-size: 40px;
+    font-size: 2.5rem;
     margin-bottom: 20px;
 }
 
 .ttd p{
-    font-family: "Cormorant Garamond", serif;
+    font-family: 'Montserrat', sans-serif;
     font-size: 16px;
     margin: 0px 30px 30px 30px;
     text-align: center;
+    color: #212121;
+
 }
 
 .ttd-activities{
@@ -1021,7 +1112,7 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
 .activity-description {
     font-family: 'Montserrat', sans-serif;
     font-size: 13px;
-    color: #444444;
+     color: #212121;
     margin: 5px 18px 10px 18px;
 }
 
@@ -1082,8 +1173,8 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
     overflow-x: auto;
     scroll-behavior: smooth;
     scroll-snap-type: x mandatory;
-    padding: 10px 5px;
-    margin-left: 10px;
+    padding: 10px 0;
+    margin-left: 0;
     anchor-name: --carousel;
 }
 
@@ -1136,6 +1227,7 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
     .ttd p {
         font-size: 16px;
         margin: 0px 0px 30px 0px;
+        font-family: 'Montserrat', sans-serif;
     }
 
     .ttd-activities {
@@ -1153,7 +1245,7 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
 
     .activity-card {
         flex: 0 0 85%;
-        margin-left: 8px;
+        margin-left: 0;
     }
 
     .activity-card img {
@@ -1184,8 +1276,7 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
 /* PLAN YOUR TRIP */
 .plan-trip {
     background-color: #f5f3eb;
-    padding: 80px 8%;
-    color: #333;
+    color: #212121;
 }
 
 .plan-container {
@@ -1203,6 +1294,7 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
 .plan-intro {
     text-align: center;
     margin-bottom: 40px;
+    font-family: 'Montserrat', sans-serif;
 }
 
 .plan-info,
@@ -1225,6 +1317,8 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
 .plan-info li,
 .plan-card p {
     line-height: 1.6;
+    font-family: 'Montserrat', sans-serif;
+    color: #212121;
 }
 
 .plan-info ul {
@@ -1297,7 +1391,7 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
 
 @media (max-width: 768px) {
     .plan-trip {
-        padding: 55px 5%;
+        padding: 0 5%;
     }
 
     .plan-trip h2 {
@@ -1317,4 +1411,154 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
     .itinerary-entry {
         align-items: flex-start;
     }
+
+    .accomodation-container,
+    .accomodation-container2,
+    .accomodation-container3,
+    .accomodation-container4 {
+        width: 92%;
+        padding: 40px 0;
+    }
+    .accomodation-par {
+        font-size: 14px;
+        margin: 0 0 20px;
+    }
+
+    .hi-h1 {
+        font-size: 2rem;
+    }
+
+    .accomodation-title,
+    .accomodation-title2,
+    .accomodation-title3,
+    .accomodation-title4 {
+        font-size: 1.6rem;
+    }
+
+    .main-image img,
+    .main-image2 img,
+    .main-image3 img,
+    .main-image4 img {
+        height: 220px;
+        border-radius: 14px;
+    }
+
+    .slider img,
+    .slider2 img,
+    .slider3 img,
+    .slider4 img {
+        width: 150px;
+        height: 100px;
+        border-radius: 10px;
+    }
+
+    .wrapper,
+    .wrapper2,
+    .wrapper3,
+    .wrapper4 {
+        margin: 15px 0 25px;
+    }
+
+    .hotel-grid,
+    .hotel-grid2,
+    .hotel-grid3,
+    .hotel-grid4 {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .info-box-attract,
+    .info-box-attract2,
+    .info-box-attract3,
+    .info-box-attract4 {
+        grid-column: span 1;
+        background-color: white;
+    }
+
+    .info-box,
+    .info-box2,
+    .info-box3,
+    .info-box4,
+    .info-box-attract,
+    .info-box-attract2,
+    .info-box-attract3,
+    .info-box-attract4 {
+        padding: 16px;
+        font-family: 'Montserrat', sans-serif;
+    }
+
+    .info-box h3,
+    .info-box2 h3,
+    .info-box3 h3,
+    .info-box4 h3,
+    .info-box-attract h3,
+    .info-box-attract2 h3,
+    .info-box-attract3 h3,
+    .info-box-attract4 h3 {
+        font-size: 1.35rem;
+    }
+
+    .info-box p,
+    .info-box2 p,
+    .info-box3 p,
+    .info-box4 p,
+    .info-box-attract p,
+    .info-box-attract2 p,
+    .info-box-attract3 p,
+    .info-box-attract4 p,
+    .hotel-info p,
+    .hotel-info2 p,
+    .hotel-info3 p,
+    .hotel-info4 p {
+        color: #212121;
+        line-height: 1.6;
+    }
+
+    .website-link,
+    .website-link2,
+    .website-link3,
+    .website-link4 {
+        margin-top: 20px;
+        padding: 10px 16px;
+        font-size: 14px;
+        font-family: 'Montserrat', sans-serif;
+    }
 }
+
+/* MOBILEVIEW HOTEL*/
+
+@media (max-width: 600px) {
+
+    .accomodation-title,
+    .accomodation-title2,
+    .accomodation-title3,
+    .accomodation-title4 {
+        font-size: 2rem;
+    }
+
+    .hotel-grid,
+    .hotel-grid2,
+    .hotel-grid3,
+    .hotel-grid4 {
+    grid-template-columns: 1fr;
+    }
+
+    .main-image img,
+    .main-image2 img,
+    .main-image3 img,
+    .main-image4 img {
+        height: 250px;
+    }
+
+    .slider img,
+    .slider2 img,
+    .slider3 img,
+    .slider4 img {
+        width: 220px;
+        height: 140px;
+        border-radius: 12px;
+        flex-shrink: 0;
+    }
+}
+
