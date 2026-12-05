@@ -78,13 +78,4 @@ clearItinerary.addEventListener('click', () => {
     displayItinerary();
 });
 
-window.addEventListener('load', function () {
-  var w = document.documentElement.clientWidth, out = [];
-  document.querySelectorAll('*').forEach(function (el) {
-    if (el.scrollWidth > w + 1) {
-      out.push(el.tagName + '.' + el.className + ' → ' + el.scrollWidth + 'px');
-    }
-  });
-  alert('viewport: ' + w + 'px\n\n' + (out.length ? out.join('\n') : 'Nothing too wide'));
-});
 
