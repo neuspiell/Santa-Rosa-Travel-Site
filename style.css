@@ -155,8 +155,501 @@ body {
  min-height: 200px;
 }
 
+/* Eat and Stay */
+.accomodation-container {
+    width: 75%;
+    max-width:1000px;
+    margin:auto;
+    padding: 60px 0;
+}
 
+.accomodation-title {
+    text-align: center;
+    font-size: 6rem;
+    margin-bottom: 30px;
+    font-family: "Cormorant Garamond", serif;
+}
 
+.main-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.wrapper {
+    overflow:hidden;
+    margin: 20px 0 40px;
+}
+
+.slider {
+    display: flex;
+    gap: 15px;
+    width: max-content;
+    animation: slide 25s linear infinite;
+}
+
+.slider img {
+    width: 220px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+@keyframes slide {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.hotel-info {
+    margin-top: 20px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.hotel-info h2 {
+    margin-bottom: 10px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 3rem;
+}
+
+.hotel-info p {
+    font-size: 1.3rem;
+}
+
+.hotel-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.info-box {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.info-box h3 {
+    margin-top: 0;
+    color:#657a42;
+    font-size: 1.7rem;
+}
+
+.info-box p {
+    margin-bottom: 0;
+    font-size: 1.2rem;
+}
+
+.info-box-attract {
+    grid-column: span 2;
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.info-box-attract h3 {
+    margin-top: 0;
+    color:#657a42;
+    font-size: 1.7rem;
+}
+
+.info-box-attract p {
+    margin-bottom: 0;
+    font-size: 1.2rem;
+}
+
+.website-link {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 20px;
+    background: #657a42;
+    color:white;
+    text-decoration: none;
+    border-radius: 30px;
+    
+}
+
+.website-link:hover {
+    background: #526c3a;
+}
+
+/* el cielito hotel */
+.accomodation-container2 {
+    width: 75%;
+    max-width:1000px;
+    margin:auto;
+    padding: 60px 0;
+}
+
+.accomodation-title2 {
+    text-align: center;
+    font-size: 6rem;
+    margin-bottom: 30px;
+    font-family: "Cormorant Garamond", serif;
+}
+
+.main-image2 img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.wrapper2 {
+    overflow:hidden;
+    margin: 20px 0 40px;
+}
+
+.slider2 {
+    display: flex;
+    gap: 15px;
+    width: max-content;
+    animation: slide 25s linear infinite;
+}
+
+.slider2 img {
+    width: 220px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+@keyframes slide2 {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.hotel-info2 {
+    margin-top: 20px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.hotel-info2 h2 {
+    margin-bottom: 10px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 3rem;
+}
+
+.hotel-info2 p {
+    font-size: 1.3rem;
+}
+
+.hotel-grid2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.info-box2 {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.info-box2 h3 {
+    margin-top: 0;
+    color:#657a42;
+    font-size: 1.7rem;
+}
+
+.info-box2 p {
+    margin-bottom: 0;
+    font-size: 1.2rem;
+}
+
+.info-box-attract2 {
+    grid-column: span 2;
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.info-box-attract2 h3 {
+    margin-top: 0;
+    color:#657a42;
+    font-size: 1.7rem;
+}
+
+.info-box-attract2 p {
+    margin-bottom: 0;
+    font-size: 1.2rem;
+}
+
+.website-link2 {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 20px;
+    background: #657a42;
+    color:white;
+    text-decoration: none;
+    border-radius: 30px;
+    
+}
+
+.website-link2:hover {
+    background: #526c3a;
+}
+
+/* PASEO PREMIER HOTEL */
+.accomodation-container3 {
+    width: 75%;
+    max-width:1000px;
+    margin:auto;
+    padding: 60px 0;
+}
+
+.accomodation-title3 {
+    text-align: center;
+    font-size: 6rem;
+    margin-bottom: 30px;
+    font-family: "Cormorant Garamond", serif;
+}
+
+.main-image3 img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.wrapper3 {
+    overflow:hidden;
+    margin: 20px 0 40px;
+}
+
+.slider3 {
+    display: flex;
+    gap: 15px;
+    width: max-content;
+    animation: slide 25s linear infinite;
+}
+
+.slider3 img {
+    width: 220px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+@keyframes slide3 {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.hotel-info3 {
+    margin-top: 20px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.hotel-info3 h2 {
+    margin-bottom: 10px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 3rem;
+}
+
+.hotel-info3 p {
+    font-size: 1.3rem;
+}
+
+.hotel-grid3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.info-box3 {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.info-box3 h3 {
+    margin-top: 0;
+    color:#657a42;
+    font-size: 1.7rem;
+}
+
+.info-box3 p {
+    margin-bottom: 0;
+    font-size: 1.2rem;
+}
+
+.info-box-attract3 {
+    grid-column: span 2;
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.info-box-attract3 h3 {
+    margin-top: 0;
+    color:#657a42;
+    font-size: 1.7rem;
+}
+
+.info-box-attract3 p {
+    margin-bottom: 0;
+    font-size: 1.2rem;
+}
+
+.website-link3 {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 20px;
+    background: #657a42;
+    color:white;
+    text-decoration: none;
+    border-radius: 30px;
+    
+}
+
+.website-link3:hover {
+    background: #526c3a;
+}
+
+/* KAWAYAN VILLAS */
+.accomodation-container4 {
+    width: 75%;
+    max-width:1000px;
+    margin:auto;
+    padding: 60px 0;
+}
+
+.accomodation-title4 {
+    text-align: center;
+    font-size: 6rem;
+    margin-bottom: 30px;
+    font-family: "Cormorant Garamond", serif;
+}
+
+.main-image4 img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.wrapper4 {
+    overflow:hidden;
+    margin: 20px 0 40px;
+}
+
+.slider4 {
+    display: flex;
+    gap: 15px;
+    width: max-content;
+    animation: slide 25s linear infinite;
+}
+
+.slider4 img {
+    width: 220px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+@keyframes slide4 {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.hotel-info4 {
+    margin-top: 20px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.hotel-info4 h2 {
+    margin-bottom: 10px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 3rem;
+}
+
+.hotel-info4 p {
+    font-size: 1.3rem;
+}
+
+.hotel-grid4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.info-box4 {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.info-box4 h3 {
+    margin-top: 0;
+    color:#657a42;
+    font-size: 1.7rem;
+}
+
+.info-box4 p {
+    margin-bottom: 0;
+    font-size: 1.2rem;
+}
+
+.info-box-attract4 {
+    grid-column: span 2;
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.info-box-attract4 h3 {
+    margin-top: 0;
+    color:#657a42;
+    font-size: 1.7rem;
+}
+
+.info-box-attract4 p {
+    margin-bottom: 0;
+    font-size: 1.2rem;
+}
+
+.website-link4 {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 20px;
+    background: #657a42;
+    color:white;
+    text-decoration: none;
+    border-radius: 30px;
+    
+}
+
+.website-link4:hover {
+    background: #526c3a;
+}
 
 
 /* MOBILE VIEW*/
