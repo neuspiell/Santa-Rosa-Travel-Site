@@ -1084,7 +1084,7 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
     padding: 30px 3%;
 }
 
-.ttd h2{
+.ttd h1{
     color: #657a42;
     text-align: center;
     font-family: "Cormorant Garamond", serif;
@@ -1098,7 +1098,6 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
     margin: 0px 30px 30px 30px;
     text-align: center;
     color: #212121;
-
 }
 
 .ttd-activities{
@@ -1120,7 +1119,7 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
 .activity-description {
     font-family: 'Montserrat', sans-serif;
     font-size: 13px;
-     color: #212121;
+    color: #212121;
     margin: 5px 18px 10px 18px;
 }
 
