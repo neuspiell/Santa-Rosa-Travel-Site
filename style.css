@@ -1243,6 +1243,7 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
 
     .activity-category {
         font-size: 23px;
+        margin-left: 5px;
     }
 
     .activity-description {
@@ -1265,7 +1266,7 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
 
     .card-container {
         gap: 12px;
-        padding: 10px 5px;
+        padding: 10px 5px 5px 0px;
     }
 
     .card-container::scroll-button(*) {
