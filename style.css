@@ -1534,7 +1534,7 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
 .member-picture img{
     width: 150px !important;
     height: 150px !important;
-    aspect-ratio: 1 / 1
+    aspect-ratio: 1 / 1;
     object-fit: cover;
     border-radius:10px;
     display: block;
