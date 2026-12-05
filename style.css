@@ -1552,14 +1552,14 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
 .cu-h1 {
     color: #657a42;
     font-family: 'Cormorant Garamond', serif;
-    font-size: 20px;
+    font-size: 30px;
 }
 
 .cu-h2 {
     font-weight: bold;
 }
 .cu-h2, .cu-h3 {
-    font-size: 13px;
+    font-size: 23px;
     font-weight: lighter;
 }
 
