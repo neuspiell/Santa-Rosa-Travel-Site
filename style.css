@@ -1078,6 +1078,30 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
     }
 }
 
+    .ta-carousel {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .carousel-controls label {
+        z-index: 5;
+        padding: 10px 12px;
+        font-size: 18px;
+        cursor: pointer;
+    }
+
+    .prev {
+        left: 10px;
+    }
+
+    .next {
+        right: 10px;
+    }
+
+    .carousel-indicators {
+        z-index: 5;
+    }
+
 /* THINGS TO DO */
 .things-to-do{
     background-color: #f5f3eb;
