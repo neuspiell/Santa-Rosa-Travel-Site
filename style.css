@@ -155,7 +155,7 @@ img {
 .hero-discover:hover {
     transition: color 0.5s ease;
     cursor: pointer;
-    color: #212121;
+    color: #ffffff;
     background-color: #B5482F;
 }
 
@@ -369,7 +369,10 @@ img {
 }
 
 .website-link:hover {
-    background: #526c3a;
+    transition: color 0.5s ease;
+    cursor: pointer;
+    color: #ffffff;
+    background-color: #B5482F;
 }
 
 /* el cielito hotel */
