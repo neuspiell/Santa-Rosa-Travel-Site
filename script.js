@@ -5,7 +5,6 @@ navHam.addEventListener('click', () => {
     navButtons.classList.toggle('active');
 });
 
-
 // ITINERARY BUILDER
 
 const destinationSelect = document.getElementById('destination-select');
