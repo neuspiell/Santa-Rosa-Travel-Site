@@ -1298,8 +1298,9 @@ input[id$="5"]:checked ~ .carousel-indicators label[for$="5"] {
     color: #315c3b;
     padding: 4px 8px;
     border-radius: 20px;
-    font-size: 10px;
-    margin-left: 0px;
+    font-size: 12px;
+    font-weight: 700;
+    margin: 0px 0px 5px 15px;
 }
 
 .activity-section{
